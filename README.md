@@ -1,3 +1,5 @@
+<img width="1038" height="475" alt="Screenshot 2026-12-08 132947" src="https://github.com/user-attachments/assets/85c6035d-d97e-4642-b39a-1d668c1d1326" />
+<img width="1038" height="475" alt="Screenshot 2026-12-08 132947" src="https://github.com/user-attachments/assets/4338ac54-5191-47b9-818b-3a70c9823a41" />
 # Ex. No.  - SIMULATION ANALYSIS ON FOUR BAR CHAIN MECHANISM
 
 ## DATE: 
@@ -53,10 +55,13 @@
 
 
 ## Output:
+<img width="1038" height="475" alt="Screenshot 2026-12-08 132947" src="https://github.com/user-attachments/assets/53b31c08-4223-4901-9f81-1705f13608be" />
+<img width="1028" height="487" alt="Screenshot 2026-12-08 133000" src="https://github.com/user-attachments/assets/9bc06706-0ec1-4470-b922-d9b3ece3fe4f" />
+<img width="1042" height="488" alt="Screenshot 2026-12-08 133016" src="https://github.com/user-attachments/assets/1f7438a7-65bf-4baf-bee4-3e2cb8cb8337" />
 
 
-### Name:
-### Register Number: 
+### Name: ANEESH R
+### Register Number: 26019673
 
 ## RESULT:
  ### Thus the displacement & velocity analysis for the given four bar chain mechanism is simulated.
